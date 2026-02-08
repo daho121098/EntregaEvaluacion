@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\servicios.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\servicios.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\modelo\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\modelo\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\modelo\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\modelo\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\modelo\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\modelo\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\modelo\\comentario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\modelo\\comentario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\controllers\\ticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\controllers\\comentariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\controllers\\comentariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\controllers\\autorizacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\controllers\\autorizacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|c:\\users\\denilson hi\\documents\\evaluaci\u00F3n altamira\\servicios.api\\servicios.api\\conexion\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01DD7F33-3807-46D1-A085-E52267AE33C5}|Servicios.API\\Servicios.API.csproj|solutionrelative:servicios.api\\conexion\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Login.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Modelo\\Login.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Login.cs",
+              "RelativeToolTip": "Servicios.API\\Modelo\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T02:44:28.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Rol.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Modelo\\Rol.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Rol.cs",
+              "RelativeToolTip": "Servicios.API\\Modelo\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T01:57:17.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Ticket.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Modelo\\Ticket.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Ticket.cs",
+              "RelativeToolTip": "Servicios.API\\Modelo\\Ticket.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:24:33.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Usuario.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Modelo\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Usuario.cs",
+              "RelativeToolTip": "Servicios.API\\Modelo\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T01:57:42.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Servicios.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\appsettings.json",
+              "RelativeToolTip": "Servicios.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-07T23:45:56.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Program.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Program.cs",
+              "RelativeToolTip": "Servicios.API\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowDEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T00:55:55.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TicketController.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Controllers\\TicketController.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Controllers\\TicketController.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Controllers\\TicketController.cs",
+              "RelativeToolTip": "Servicios.API\\Controllers\\TicketController.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAowOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:31:22.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Servicios.API.csproj",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Servicios.API.csproj",
+              "RelativeDocumentMoniker": "Servicios.API\\Servicios.API.csproj",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Servicios.API.csproj",
+              "RelativeToolTip": "Servicios.API\\Servicios.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-07T23:17:43.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Comentario.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Comentario.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Modelo\\Comentario.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Modelo\\Comentario.cs",
+              "RelativeToolTip": "Servicios.API\\Modelo\\Comentario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:30:17.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ComentarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Controllers\\ComentarioController.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Controllers\\ComentarioController.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Controllers\\ComentarioController.cs",
+              "RelativeToolTip": "Servicios.API\\Controllers\\ComentarioController.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAowMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:36:18.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AutorizacionController.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Controllers\\AutorizacionController.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Controllers\\AutorizacionController.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Controllers\\AutorizacionController.cs",
+              "RelativeToolTip": "Servicios.API\\Controllers\\AutorizacionController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T01:59:29.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Conexion\\DbContext.cs",
+              "RelativeDocumentMoniker": "Servicios.API\\Conexion\\DbContext.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluaci\u00F3n altamira\\Servicios.API\\Servicios.API\\Conexion\\DbContext.cs",
+              "RelativeToolTip": "Servicios.API\\Conexion\\DbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA3wCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:16:13.481Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
